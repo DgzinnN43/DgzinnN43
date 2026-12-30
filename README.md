@@ -12,8 +12,6 @@ Oi, eu sou o Dalmi. Curso Engenharia de Software na UniCesumar, moro em Lages, S
 | **Dark Factory AI** (em desenvolvimento, código privado) | Sistema que organiza a produção de vídeos em etapas, com aprovação humana antes de publicar | Python, FastAPI, SQLite |
 | [**Tela de login**](https://github.com/DgzinnN43/Tela-de-login) | Meu primeiro projeto: uma tela de login que se adapta ao celular | HTML, CSS |
 
-Uso inteligência artificial como apoio no desenvolvimento dos projetos em andamento.
-
 ## Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
