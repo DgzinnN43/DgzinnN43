@@ -1,24 +1,25 @@
-## Bem-vindo(a) ao perfil do Gabriel Monteiro 😁
+<img src="./banner.svg" alt="Dalmi Monteiro, estudante de Engenharia de Software" width="100%">
 
- <div>
-   <a href="https://github.com/DgzinnN43">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DgzinnN43&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DgzinnN43&layout=compact&langs_count=6&theme=tokyonight"/>
+Oi, eu sou o Dalmi. Curso Engenharia de Software na UniCesumar, moro em Lages, SC, e busco minha primeira oportunidade em TI, como estágio ou vaga júnior em desenvolvimento de software ou cibersegurança. Aceito trabalho remoto ou presencial em Lages.
 
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
- <br>
- 
-  ###  me segue  nas redes abaixo!
- 
-<div> 
-  <a href="https://www.linkedin.com/in/gabriel-monteiro-275949275/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/DgzinnN43/DgzinnN43/blob/output/github-contribution-grid-snake.svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gabrielmonteirorold/)
 
-</div>
+## Projetos
+
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **RPG Online** (em desenvolvimento, código privado) | Protótipo de RPG 3D multiplayer, com servidor que valida os movimentos e as batalhas por turnos | Godot, GDScript |
+| **Dark Factory AI** (em desenvolvimento, código privado) | Sistema que organiza a produção de vídeos em etapas, com aprovação humana antes de publicar | Python, FastAPI, SQLite |
+| [**Tela de login**](https://github.com/DgzinnN43/Tela-de-login) | Meu primeiro projeto: uma tela de login que se adapta ao celular | HTML, CSS |
+
+Uso inteligência artificial como apoio no desenvolvimento dos projetos em andamento.
+
+## Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
